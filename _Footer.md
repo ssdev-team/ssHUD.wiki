@@ -1,3 +1,5 @@
+# **How to install the addon**
+
 ## First stage
 Download the files and place them on your desktop.
 
