@@ -1,1 +1,1 @@
-Welcome to the sshud wiki!
+**Here are the useful guides for the HUD**
