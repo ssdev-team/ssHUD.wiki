@@ -1,1 +1,0 @@
-There is all of the wiki you need to SSHud.
