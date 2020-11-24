@@ -1,1 +1,1 @@
-**Found a problem? Tell us in the problems section.**
+* **Found a problem? Tell us in the problems section.**
