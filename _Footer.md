@@ -1,1 +1,1 @@
-[Join our discord : https://discord.gg/aY3rGxVTaa](https://discord.gg/aY3rGxVTaa)
+**Join our discord : [https://discord.gg/aY3rGxVTaa](https://discord.gg/aY3rGxVTaa)**
