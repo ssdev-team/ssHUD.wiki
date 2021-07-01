@@ -2,7 +2,7 @@
 
 * **Issues :** All issues people found of our addon.
 
-* **Pull requests :** Not important for you.
+* **Pull requests :** Help us.
 
 * **Wiki :** Find your information you need about our addon.
 
